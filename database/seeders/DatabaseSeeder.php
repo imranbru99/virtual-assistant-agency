@@ -249,5 +249,7 @@ Staff: match and appointment updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
